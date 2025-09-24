@@ -1,0 +1,501 @@
+disease,symptom_1,symptom_2,symptom_3,symptom_4,symptom_5
+Stroke,sudden numbness,confusion,trouble speaking,severe headache,dizziness
+Appendicitis,loss of appetite,abdominal pain,fever,nausea,vomiting
+Epilepsy,seizures,temporary confusion,uncontrollable jerking,staring spell,back pain
+Appendicitis,vomiting,fever,loss of appetite,abdominal pain,nausea
+Typhoid,fever,abdominal pain,headache,constipation,rash
+Sinusitis,nasal congestion,facial pain,headache,cough,fatigue
+Appendicitis,loss of appetite,fever,vomiting,nausea,abdominal pain
+Chickenpox,fatigue,rash,itching,loss of appetite,fever
+Common Cold,cough,headache,sore throat,sneezing,runny nose
+Pneumonia,cough,difficulty breathing,chest pain,fatigue,fever
+Dengue Fever,high fever,rash,severe headache,pain behind eyes,joint pain
+Tuberculosis,fatigue,night sweats,fever,weight loss,cough
+Epilepsy,staring spell,uncontrollable jerking,temporary confusion,seizures,balance problems
+Food Poisoning,diarrhea,abdominal pain,nausea,fever,vomiting
+Polio,headache,sore throat,fever,vomiting,fatigue
+Epilepsy,temporary confusion,staring spell,uncontrollable jerking,seizures,frequent urination
+Tuberculosis,fatigue,night sweats,fever,weight loss,cough
+Gastroenteritis,diarrhea,vomiting,headache,abdominal pain,fever
+Stroke,severe headache,dizziness,sudden numbness,trouble speaking,confusion
+Measles,rash,high fever,runny nose,red eyes,cough
+Diabetes,increased thirst,frequent urination,weight loss,increased hunger,fatigue
+Epilepsy,seizures,temporary confusion,uncontrollable jerking,staring spell,rash
+Migraine,severe headache,vomiting,sensitivity to sound,sensitivity to light,nausea
+Osteoporosis,bone fracture,stooped posture,loss of height,back pain,dry skin
+Sinusitis,facial pain,cough,headache,nasal congestion,fatigue
+Polio,sore throat,headache,vomiting,fatigue,fever
+Rabies,fever,anxiety,confusion,difficulty swallowing,headache
+Common Cold,sneezing,runny nose,cough,headache,sore throat
+Epilepsy,staring spell,uncontrollable jerking,seizures,temporary confusion,muscle aches
+Mumps,headache,swollen salivary glands,fever,fatigue,muscle aches
+Mumps,fever,swollen salivary glands,fatigue,headache,muscle aches
+Pertussis,severe cough,vomiting,runny nose,mild fever,fatigue
+Parkinson's Disease,balance problems,stiffness,slowed movement,tremor,trouble speaking
+Appendicitis,vomiting,loss of appetite,nausea,abdominal pain,fever
+Measles,runny nose,rash,red eyes,high fever,cough
+Osteoporosis,back pain,loss of height,bone fracture,stooped posture,sensitivity to sound
+Malaria,muscle pain,fever,chills,headache,nausea
+Alzheimer's Disease,mood changes,memory loss,difficulty speaking,confusion,chills
+Stroke,confusion,trouble speaking,dizziness,sudden numbness,severe headache
+Heart Attack,fatigue,shortness of breath,nausea,cold sweat,chest pain
+Hepatitis,nausea,jaundice,abdominal pain,dark urine,fatigue
+Epilepsy,uncontrollable jerking,temporary confusion,seizures,staring spell,abdominal pain
+Tuberculosis,night sweats,fever,weight loss,fatigue,cough
+Cholera,diarrhea,shock,dehydration,leg cramps,vomiting
+Appendicitis,loss of appetite,nausea,fever,abdominal pain,vomiting
+Measles,rash,high fever,runny nose,red eyes,cough
+Appendicitis,nausea,loss of appetite,abdominal pain,fever,vomiting
+Hyperthyroidism,rapid heartbeat,anxiety,weight loss,increased appetite,sweating
+Hypothyroidism,increased sensitivity to cold,dry skin,constipation,weight gain,fatigue
+Food Poisoning,diarrhea,nausea,abdominal pain,fever,vomiting
+Malaria,fever,chills,headache,muscle pain,nausea
+Hypertension,headache,dizziness,chest pain,blurred vision,shortness of breath
+Measles,red eyes,runny nose,high fever,cough,rash
+Tetanus,sweating,jaw cramping,headache,fever,muscle spasms
+Pertussis,severe cough,fatigue,vomiting,mild fever,runny nose
+Migraine,nausea,sensitivity to light,severe headache,sensitivity to sound,vomiting
+Asthma,shortness of breath,cough,chest tightness,wheezing,muscle aches
+Food Poisoning,nausea,abdominal pain,fever,diarrhea,vomiting
+Hepatitis,jaundice,abdominal pain,nausea,dark urine,fatigue
+Diabetes,weight loss,increased thirst,increased hunger,frequent urination,fatigue
+Pertussis,mild fever,vomiting,runny nose,severe cough,fatigue
+Malaria,nausea,chills,muscle pain,headache,fever
+Hepatitis,jaundice,nausea,dark urine,abdominal pain,fatigue
+Chickenpox,fever,fatigue,itching,rash,loss of appetite
+Alzheimer's Disease,confusion,memory loss,mood changes,difficulty speaking,tremor
+Arthritis,joint pain,swelling,decreased range of motion,stiffness,cough
+Asthma,wheezing,chest tightness,shortness of breath,cough,joint pain
+Urinary Tract Infection,abdominal pain,frequent urination,burning sensation,cloudy urine,muscle spasms
+Arthritis,swelling,joint pain,decreased range of motion,stiffness,increased hunger
+Common Cold,cough,headache,sneezing,runny nose,sore throat
+Cholera,diarrhea,leg cramps,shock,vomiting,dehydration
+Arthritis,stiffness,decreased range of motion,joint pain,swelling,cloudy urine
+Hypothyroidism,increased sensitivity to cold,dry skin,constipation,weight gain,fatigue
+Rubella,runny nose,rash,fever,headache,red eyes
+Hyperthyroidism,anxiety,weight loss,sweating,increased appetite,rapid heartbeat
+Measles,rash,cough,runny nose,high fever,red eyes
+Hypertension,chest pain,blurred vision,shortness of breath,headache,dizziness
+Diabetes,frequent urination,increased hunger,fatigue,weight loss,increased thirst
+Diabetes,frequent urination,increased thirst,weight loss,increased hunger,fatigue
+Sinusitis,cough,nasal congestion,fatigue,headache,facial pain
+Hypothyroidism,fatigue,weight gain,constipation,dry skin,increased sensitivity to cold
+Typhoid,rash,abdominal pain,constipation,fever,headache
+Stroke,sudden numbness,severe headache,confusion,dizziness,trouble speaking
+Diphtheria,fatigue,fever,swollen glands,sore throat,difficulty breathing
+Asthma,cough,wheezing,chest tightness,shortness of breath,headache
+Malaria,fever,headache,muscle pain,nausea,chills
+Common Cold,headache,sore throat,runny nose,cough,sneezing
+Alzheimer's Disease,mood changes,confusion,memory loss,difficulty speaking,seizures
+Heart Attack,nausea,chest pain,shortness of breath,cold sweat,fatigue
+Tuberculosis,weight loss,night sweats,fatigue,cough,fever
+Food Poisoning,nausea,fever,abdominal pain,vomiting,diarrhea
+Bronchitis,fever,shortness of breath,mucus production,cough,fatigue
+Gastroenteritis,diarrhea,headache,fever,vomiting,abdominal pain
+Appendicitis,loss of appetite,nausea,fever,vomiting,abdominal pain
+Pertussis,vomiting,mild fever,severe cough,fatigue,runny nose
+Heart Attack,nausea,cold sweat,fatigue,chest pain,shortness of breath
+Urinary Tract Infection,abdominal pain,frequent urination,burning sensation,cloudy urine,sudden numbness
+Sinusitis,headache,cough,facial pain,nasal congestion,fatigue
+Diphtheria,fatigue,sore throat,swollen glands,fever,difficulty breathing
+Cholera,vomiting,leg cramps,shock,diarrhea,dehydration
+Bronchitis,fatigue,shortness of breath,cough,fever,mucus production
+Pneumonia,chest pain,difficulty breathing,fever,cough,fatigue
+Multiple Sclerosis,fatigue,vision problems,weakness,tingling,numbness
+Pertussis,fatigue,severe cough,mild fever,runny nose,vomiting
+Diabetes,frequent urination,increased thirst,fatigue,weight loss,increased hunger
+Pertussis,fatigue,severe cough,runny nose,mild fever,vomiting
+Food Poisoning,abdominal pain,diarrhea,nausea,vomiting,fever
+Osteoporosis,bone fracture,back pain,loss of height,stooped posture,decreased range of motion
+Hypothyroidism,increased sensitivity to cold,weight gain,dry skin,constipation,fatigue
+Asthma,shortness of breath,wheezing,cough,chest tightness,diarrhea
+Anemia,dizziness,pale skin,fatigue,weakness,shortness of breath
+Stroke,trouble speaking,sudden numbness,dizziness,severe headache,confusion
+Pertussis,mild fever,vomiting,fatigue,severe cough,runny nose
+Anemia,weakness,dizziness,pale skin,fatigue,shortness of breath
+Typhoid,fever,constipation,rash,abdominal pain,headache
+Mumps,muscle aches,fever,fatigue,headache,swollen salivary glands
+Tetanus,sweating,jaw cramping,muscle spasms,fever,headache
+Heart Attack,cold sweat,fatigue,chest pain,shortness of breath,nausea
+Urinary Tract Infection,frequent urination,cloudy urine,burning sensation,abdominal pain,sweating
+Epilepsy,staring spell,seizures,uncontrollable jerking,temporary confusion,cough
+Hypothyroidism,weight gain,increased sensitivity to cold,constipation,fatigue,dry skin
+Osteoporosis,back pain,stooped posture,bone fracture,loss of height,pain during urination
+Migraine,sensitivity to light,sensitivity to sound,severe headache,vomiting,nausea
+Pneumonia,chest pain,fever,cough,difficulty breathing,fatigue
+Cholera,dehydration,diarrhea,shock,vomiting,leg cramps
+Tetanus,headache,sweating,muscle spasms,fever,jaw cramping
+Polio,sore throat,fever,headache,vomiting,fatigue
+Chickenpox,loss of appetite,fatigue,rash,fever,itching
+Diabetes,fatigue,increased thirst,frequent urination,weight loss,increased hunger
+Chickenpox,rash,fever,loss of appetite,fatigue,itching
+Chickenpox,rash,loss of appetite,itching,fever,fatigue
+Rabies,difficulty swallowing,anxiety,confusion,fever,headache
+Migraine,nausea,vomiting,sensitivity to sound,sensitivity to light,severe headache
+Migraine,sensitivity to light,nausea,sensitivity to sound,severe headache,vomiting
+Alzheimer's Disease,difficulty speaking,memory loss,mood changes,confusion,chills
+Malaria,fever,nausea,headache,chills,muscle pain
+Diabetes,frequent urination,fatigue,increased thirst,increased hunger,weight loss
+Gastroenteritis,fever,diarrhea,vomiting,abdominal pain,headache
+Rabies,anxiety,difficulty swallowing,headache,confusion,fever
+Asthma,cough,wheezing,chest tightness,shortness of breath,muscle aches
+Malaria,fever,headache,nausea,muscle pain,chills
+Hyperthyroidism,anxiety,sweating,increased appetite,rapid heartbeat,weight loss
+Rabies,confusion,anxiety,fever,headache,difficulty swallowing
+Influenza,cough,fever,fatigue,headache,muscle pain
+Hypertension,dizziness,shortness of breath,headache,chest pain,blurred vision
+Dengue Fever,high fever,rash,joint pain,severe headache,pain behind eyes
+Chickenpox,fatigue,rash,itching,fever,loss of appetite
+Cholera,vomiting,leg cramps,shock,diarrhea,dehydration
+Hypothyroidism,constipation,dry skin,increased sensitivity to cold,fatigue,weight gain
+Hypertension,headache,dizziness,shortness of breath,blurred vision,chest pain
+Osteoporosis,loss of height,back pain,stooped posture,bone fracture,sneezing
+Appendicitis,abdominal pain,vomiting,nausea,fever,loss of appetite
+Stroke,severe headache,dizziness,sudden numbness,trouble speaking,confusion
+Appendicitis,abdominal pain,vomiting,fever,nausea,loss of appetite
+Pertussis,runny nose,mild fever,vomiting,fatigue,severe cough
+Osteoporosis,back pain,loss of height,stooped posture,bone fracture,tremor
+Malaria,muscle pain,nausea,headache,fever,chills
+Measles,cough,runny nose,rash,red eyes,high fever
+Dengue Fever,pain behind eyes,rash,joint pain,severe headache,high fever
+Tuberculosis,fatigue,fever,weight loss,cough,night sweats
+Hypertension,shortness of breath,blurred vision,chest pain,dizziness,headache
+Typhoid,rash,constipation,headache,fever,abdominal pain
+Chickenpox,fever,rash,loss of appetite,itching,fatigue
+Asthma,shortness of breath,wheezing,chest tightness,cough,pain during urination
+Diphtheria,fever,fatigue,swollen glands,difficulty breathing,sore throat
+Asthma,cough,shortness of breath,chest tightness,wheezing,shock
+Hepatitis,fatigue,jaundice,nausea,abdominal pain,dark urine
+Arthritis,decreased range of motion,joint pain,stiffness,swelling,dry skin
+Mumps,muscle aches,headache,fever,swollen salivary glands,fatigue
+Urinary Tract Infection,frequent urination,burning sensation,abdominal pain,cloudy urine,fatigue
+Tetanus,muscle spasms,sweating,fever,headache,jaw cramping
+Parkinson's Disease,slowed movement,tremor,stiffness,balance problems,chills
+Stroke,trouble speaking,sudden numbness,severe headache,dizziness,confusion
+Cholera,vomiting,diarrhea,shock,dehydration,leg cramps
+Kidney Stones,pain during urination,nausea,severe pain,vomiting,cloudy urine
+Pneumonia,cough,fatigue,difficulty breathing,chest pain,fever
+Parkinson's Disease,tremor,stiffness,slowed movement,balance problems,bone fracture
+Cholera,diarrhea,vomiting,shock,leg cramps,dehydration
+Diabetes,weight loss,increased thirst,fatigue,frequent urination,increased hunger
+Common Cold,headache,runny nose,sneezing,sore throat,cough
+Alzheimer's Disease,confusion,memory loss,mood changes,difficulty speaking,severe pain
+Diabetes,increased hunger,weight loss,increased thirst,fatigue,frequent urination
+Multiple Sclerosis,numbness,vision problems,fatigue,weakness,tingling
+Cholera,leg cramps,diarrhea,dehydration,vomiting,shock
+Tetanus,jaw cramping,fever,sweating,muscle spasms,headache
+Multiple Sclerosis,fatigue,numbness,vision problems,tingling,weakness
+Pertussis,runny nose,fatigue,mild fever,vomiting,severe cough
+Kidney Stones,vomiting,severe pain,pain during urination,nausea,cloudy urine
+Epilepsy,uncontrollable jerking,temporary confusion,staring spell,seizures,muscle spasms
+Rabies,anxiety,confusion,difficulty swallowing,fever,headache
+Hepatitis,nausea,abdominal pain,jaundice,fatigue,dark urine
+Kidney Stones,vomiting,nausea,cloudy urine,pain during urination,severe pain
+Tetanus,sweating,muscle spasms,fever,jaw cramping,headache
+Food Poisoning,nausea,vomiting,diarrhea,fever,abdominal pain
+Food Poisoning,diarrhea,nausea,vomiting,fever,abdominal pain
+Hepatitis,abdominal pain,jaundice,dark urine,nausea,fatigue
+Sinusitis,facial pain,fatigue,cough,headache,nasal congestion
+Tuberculosis,night sweats,cough,fever,fatigue,weight loss
+Hypothyroidism,dry skin,constipation,increased sensitivity to cold,fatigue,weight gain
+Food Poisoning,fever,vomiting,abdominal pain,diarrhea,nausea
+Food Poisoning,nausea,diarrhea,abdominal pain,vomiting,fever
+Kidney Stones,pain during urination,vomiting,nausea,cloudy urine,severe pain
+Sinusitis,fatigue,cough,headache,facial pain,nasal congestion
+Appendicitis,nausea,abdominal pain,vomiting,fever,loss of appetite
+Bronchitis,fatigue,mucus production,shortness of breath,cough,fever
+Pertussis,runny nose,vomiting,fatigue,mild fever,severe cough
+Osteoporosis,back pain,stooped posture,loss of height,bone fracture,seizures
+Kidney Stones,vomiting,nausea,severe pain,cloudy urine,pain during urination
+Mumps,fatigue,headache,swollen salivary glands,fever,muscle aches
+Typhoid,fever,abdominal pain,constipation,rash,headache
+Urinary Tract Infection,frequent urination,abdominal pain,cloudy urine,burning sensation,nausea
+Dengue Fever,pain behind eyes,high fever,rash,joint pain,severe headache
+Pertussis,mild fever,vomiting,runny nose,fatigue,severe cough
+Tetanus,sweating,jaw cramping,fever,muscle spasms,headache
+Gastroenteritis,diarrhea,headache,abdominal pain,fever,vomiting
+Common Cold,sore throat,runny nose,sneezing,cough,headache
+Pertussis,vomiting,mild fever,severe cough,fatigue,runny nose
+Polio,headache,fever,vomiting,sore throat,fatigue
+Influenza,muscle pain,fever,headache,fatigue,cough
+Tuberculosis,night sweats,weight loss,fatigue,cough,fever
+Hypertension,dizziness,chest pain,blurred vision,shortness of breath,headache
+Rubella,runny nose,headache,fever,rash,red eyes
+Bronchitis,mucus production,fever,fatigue,shortness of breath,cough
+Tuberculosis,fever,fatigue,cough,weight loss,night sweats
+Influenza,cough,fever,fatigue,headache,muscle pain
+Parkinson's Disease,slowed movement,stiffness,tremor,balance problems,chest pain
+Tuberculosis,fever,night sweats,weight loss,cough,fatigue
+Sinusitis,facial pain,fatigue,cough,nasal congestion,headache
+Heart Attack,cold sweat,chest pain,fatigue,shortness of breath,nausea
+Influenza,muscle pain,fever,headache,cough,fatigue
+Mumps,swollen salivary glands,headache,fatigue,fever,muscle aches
+Hyperthyroidism,weight loss,increased appetite,rapid heartbeat,sweating,anxiety
+Rubella,fever,red eyes,rash,headache,runny nose
+Pneumonia,fever,chest pain,difficulty breathing,cough,fatigue
+Migraine,sensitivity to sound,sensitivity to light,severe headache,nausea,vomiting
+Gastroenteritis,vomiting,diarrhea,fever,abdominal pain,headache
+Rabies,fever,headache,anxiety,difficulty swallowing,confusion
+Chickenpox,fever,rash,itching,fatigue,loss of appetite
+Typhoid,abdominal pain,rash,constipation,fever,headache
+Asthma,wheezing,shortness of breath,chest tightness,cough,weight loss
+Hypothyroidism,dry skin,constipation,increased sensitivity to cold,weight gain,fatigue
+Alzheimer's Disease,confusion,memory loss,mood changes,difficulty speaking,dark urine
+Parkinson's Disease,balance problems,stiffness,slowed movement,tremor,runny nose
+Common Cold,sneezing,runny nose,headache,sore throat,cough
+Gastroenteritis,abdominal pain,vomiting,diarrhea,headache,fever
+Heart Attack,shortness of breath,fatigue,chest pain,cold sweat,nausea
+Pneumonia,chest pain,fatigue,difficulty breathing,cough,fever
+Malaria,nausea,headache,chills,fever,muscle pain
+Sinusitis,nasal congestion,cough,fatigue,headache,facial pain
+Cholera,vomiting,shock,dehydration,diarrhea,leg cramps
+Osteoporosis,loss of height,bone fracture,stooped posture,back pain,difficulty breathing
+Gastroenteritis,headache,vomiting,diarrhea,abdominal pain,fever
+Heart Attack,shortness of breath,cold sweat,fatigue,chest pain,nausea
+Anemia,dizziness,shortness of breath,fatigue,weakness,pale skin
+Rabies,headache,anxiety,confusion,difficulty swallowing,fever
+Heart Attack,cold sweat,nausea,fatigue,chest pain,shortness of breath
+Tuberculosis,night sweats,cough,fever,fatigue,weight loss
+Malaria,chills,muscle pain,headache,nausea,fever
+Dengue Fever,high fever,pain behind eyes,rash,joint pain,severe headache
+Bronchitis,fatigue,cough,fever,mucus production,shortness of breath
+Common Cold,sneezing,runny nose,headache,sore throat,cough
+Tetanus,fever,muscle spasms,sweating,headache,jaw cramping
+Hyperthyroidism,anxiety,increased appetite,rapid heartbeat,sweating,weight loss
+Alzheimer's Disease,confusion,memory loss,mood changes,difficulty speaking,difficulty breathing
+Rabies,headache,difficulty swallowing,anxiety,fever,confusion
+Anemia,shortness of breath,weakness,pale skin,fatigue,dizziness
+Parkinson's Disease,stiffness,tremor,slowed movement,balance problems,muscle aches
+Hypothyroidism,weight gain,dry skin,fatigue,increased sensitivity to cold,constipation
+Arthritis,joint pain,swelling,decreased range of motion,stiffness,staring spell
+Pneumonia,cough,fatigue,fever,difficulty breathing,chest pain
+Food Poisoning,vomiting,nausea,fever,diarrhea,abdominal pain
+Pertussis,fatigue,severe cough,runny nose,mild fever,vomiting
+Rubella,headache,rash,runny nose,red eyes,fever
+Tetanus,muscle spasms,jaw cramping,headache,sweating,fever
+Malaria,chills,muscle pain,headache,fever,nausea
+Gastroenteritis,fever,abdominal pain,vomiting,diarrhea,headache
+Food Poisoning,abdominal pain,fever,diarrhea,vomiting,nausea
+Hypertension,shortness of breath,blurred vision,dizziness,headache,chest pain
+Rubella,rash,red eyes,fever,headache,runny nose
+Asthma,chest tightness,cough,wheezing,shortness of breath,increased sensitivity to cold
+Gastroenteritis,diarrhea,vomiting,fever,abdominal pain,headache
+Pertussis,fatigue,mild fever,severe cough,vomiting,runny nose
+Migraine,sensitivity to light,nausea,severe headache,vomiting,sensitivity to sound
+Rubella,headache,red eyes,rash,fever,runny nose
+Alzheimer's Disease,mood changes,difficulty speaking,memory loss,confusion,staring spell
+Hepatitis,dark urine,jaundice,nausea,fatigue,abdominal pain
+Gastroenteritis,headache,diarrhea,vomiting,abdominal pain,fever
+Diphtheria,swollen glands,sore throat,difficulty breathing,fatigue,fever
+Multiple Sclerosis,vision problems,fatigue,numbness,weakness,tingling
+Chickenpox,rash,fatigue,fever,loss of appetite,itching
+Appendicitis,abdominal pain,fever,loss of appetite,nausea,vomiting
+Hyperthyroidism,weight loss,increased appetite,sweating,anxiety,rapid heartbeat
+Parkinson's Disease,balance problems,slowed movement,stiffness,tremor,nasal congestion
+Typhoid,fever,headache,abdominal pain,constipation,rash
+Cholera,shock,diarrhea,leg cramps,vomiting,dehydration
+Measles,red eyes,rash,runny nose,high fever,cough
+Diphtheria,sore throat,fatigue,swollen glands,difficulty breathing,fever
+Dengue Fever,high fever,joint pain,pain behind eyes,rash,severe headache
+Bronchitis,fatigue,shortness of breath,mucus production,cough,fever
+Epilepsy,seizures,staring spell,uncontrollable jerking,temporary confusion,itching
+Anemia,pale skin,shortness of breath,weakness,dizziness,fatigue
+Diabetes,increased hunger,weight loss,fatigue,frequent urination,increased thirst
+Heart Attack,shortness of breath,fatigue,chest pain,nausea,cold sweat
+Rubella,runny nose,fever,headache,rash,red eyes
+Asthma,shortness of breath,wheezing,chest tightness,cough,dehydration
+Chickenpox,loss of appetite,fatigue,itching,rash,fever
+Measles,rash,cough,red eyes,runny nose,high fever
+Hepatitis,fatigue,dark urine,abdominal pain,jaundice,nausea
+Measles,red eyes,high fever,cough,rash,runny nose
+Gastroenteritis,fever,headache,abdominal pain,diarrhea,vomiting
+Cholera,vomiting,shock,diarrhea,leg cramps,dehydration
+Food Poisoning,nausea,vomiting,diarrhea,abdominal pain,fever
+Rabies,anxiety,headache,confusion,difficulty swallowing,fever
+Diphtheria,sore throat,difficulty breathing,fatigue,fever,swollen glands
+Migraine,severe headache,sensitivity to light,sensitivity to sound,nausea,vomiting
+Polio,fever,sore throat,headache,vomiting,fatigue
+Tetanus,jaw cramping,headache,fever,sweating,muscle spasms
+Polio,fatigue,headache,fever,sore throat,vomiting
+Arthritis,decreased range of motion,swelling,stiffness,joint pain,swollen salivary glands
+Bronchitis,shortness of breath,mucus production,cough,fever,fatigue
+Diphtheria,fever,swollen glands,fatigue,difficulty breathing,sore throat
+Asthma,wheezing,shortness of breath,chest tightness,cough,facial pain
+Parkinson's Disease,balance problems,stiffness,slowed movement,tremor,fatigue
+Common Cold,headache,cough,sore throat,runny nose,sneezing
+Urinary Tract Infection,frequent urination,cloudy urine,abdominal pain,burning sensation,fever
+Stroke,severe headache,trouble speaking,dizziness,confusion,sudden numbness
+Cholera,shock,vomiting,leg cramps,diarrhea,dehydration
+Bronchitis,cough,mucus production,fatigue,shortness of breath,fever
+Urinary Tract Infection,frequent urination,abdominal pain,burning sensation,cloudy urine,itching
+Pertussis,severe cough,fatigue,vomiting,runny nose,mild fever
+Mumps,fatigue,headache,swollen salivary glands,muscle aches,fever
+Polio,headache,fatigue,sore throat,fever,vomiting
+Tuberculosis,cough,weight loss,fatigue,fever,night sweats
+Hypertension,dizziness,headache,shortness of breath,chest pain,blurred vision
+Epilepsy,staring spell,temporary confusion,seizures,uncontrollable jerking,vomiting
+Appendicitis,fever,loss of appetite,nausea,abdominal pain,vomiting
+Tetanus,sweating,muscle spasms,jaw cramping,fever,headache
+Osteoporosis,stooped posture,bone fracture,back pain,loss of height,difficulty swallowing
+Measles,cough,high fever,red eyes,runny nose,rash
+Rabies,anxiety,fever,difficulty swallowing,confusion,headache
+Chickenpox,fatigue,rash,itching,loss of appetite,fever
+Malaria,headache,fever,chills,muscle pain,nausea
+Typhoid,constipation,headache,fever,rash,abdominal pain
+Parkinson's Disease,tremor,balance problems,slowed movement,stiffness,muscle pain
+Arthritis,stiffness,joint pain,decreased range of motion,swelling,dehydration
+Diphtheria,fatigue,sore throat,difficulty breathing,swollen glands,fever
+Influenza,muscle pain,cough,fever,fatigue,headache
+Pneumonia,chest pain,cough,difficulty breathing,fever,fatigue
+Diabetes,increased thirst,increased hunger,frequent urination,fatigue,weight loss
+Dengue Fever,pain behind eyes,severe headache,joint pain,high fever,rash
+Anemia,shortness of breath,dizziness,pale skin,weakness,fatigue
+Asthma,wheezing,shortness of breath,chest tightness,cough,tremor
+Gastroenteritis,abdominal pain,vomiting,diarrhea,fever,headache
+Influenza,fatigue,fever,muscle pain,cough,headache
+Hyperthyroidism,weight loss,anxiety,rapid heartbeat,sweating,increased appetite
+Gastroenteritis,vomiting,fever,diarrhea,abdominal pain,headache
+Measles,runny nose,high fever,red eyes,cough,rash
+Dengue Fever,joint pain,severe headache,rash,high fever,pain behind eyes
+Common Cold,runny nose,sore throat,cough,sneezing,headache
+Hypertension,chest pain,shortness of breath,blurred vision,headache,dizziness
+Typhoid,fever,headache,constipation,rash,abdominal pain
+Hepatitis,dark urine,nausea,jaundice,abdominal pain,fatigue
+Osteoporosis,back pain,stooped posture,loss of height,bone fracture,shock
+Arthritis,joint pain,decreased range of motion,swelling,stiffness,vomiting
+Heart Attack,shortness of breath,chest pain,fatigue,nausea,cold sweat
+Polio,fever,headache,vomiting,sore throat,fatigue
+Diphtheria,fever,swollen glands,sore throat,fatigue,difficulty breathing
+Diphtheria,fever,sore throat,swollen glands,fatigue,difficulty breathing
+Kidney Stones,vomiting,severe pain,pain during urination,cloudy urine,nausea
+Polio,vomiting,headache,sore throat,fatigue,fever
+Parkinson's Disease,slowed movement,stiffness,tremor,balance problems,jaundice
+Dengue Fever,high fever,joint pain,pain behind eyes,rash,severe headache
+Chickenpox,rash,loss of appetite,fever,fatigue,itching
+Migraine,sensitivity to sound,nausea,severe headache,sensitivity to light,vomiting
+Measles,cough,runny nose,rash,red eyes,high fever
+Dengue Fever,severe headache,high fever,rash,joint pain,pain behind eyes
+Anemia,fatigue,dizziness,weakness,shortness of breath,pale skin
+Asthma,wheezing,cough,shortness of breath,chest tightness,tremor
+Typhoid,abdominal pain,constipation,headache,fever,rash
+Hyperthyroidism,rapid heartbeat,increased appetite,sweating,weight loss,anxiety
+Sinusitis,facial pain,cough,headache,fatigue,nasal congestion
+Kidney Stones,nausea,pain during urination,cloudy urine,severe pain,vomiting
+Stroke,confusion,trouble speaking,dizziness,sudden numbness,severe headache
+Hyperthyroidism,rapid heartbeat,weight loss,increased appetite,anxiety,sweating
+Alzheimer's Disease,memory loss,confusion,difficulty speaking,mood changes,loss of appetite
+Anemia,fatigue,pale skin,weakness,dizziness,shortness of breath
+Urinary Tract Infection,burning sensation,frequent urination,cloudy urine,abdominal pain,back pain
+Anemia,dizziness,weakness,pale skin,shortness of breath,fatigue
+Tetanus,headache,muscle spasms,jaw cramping,sweating,fever
+Urinary Tract Infection,cloudy urine,abdominal pain,frequent urination,burning sensation,difficulty swallowing
+Polio,headache,sore throat,vomiting,fatigue,fever
+Hepatitis,abdominal pain,dark urine,jaundice,fatigue,nausea
+Diphtheria,difficulty breathing,fatigue,sore throat,fever,swollen glands
+Hepatitis,fatigue,abdominal pain,jaundice,nausea,dark urine
+Hypertension,headache,shortness of breath,dizziness,blurred vision,chest pain
+Parkinson's Disease,stiffness,slowed movement,balance problems,tremor,mood changes
+Pertussis,fatigue,runny nose,mild fever,vomiting,severe cough
+Malaria,headache,chills,fever,nausea,muscle pain
+Pertussis,severe cough,vomiting,fatigue,mild fever,runny nose
+Multiple Sclerosis,fatigue,weakness,vision problems,numbness,tingling
+Multiple Sclerosis,vision problems,tingling,fatigue,weakness,numbness
+Rubella,rash,runny nose,headache,fever,red eyes
+Rabies,confusion,fever,headache,anxiety,difficulty swallowing
+Malaria,nausea,muscle pain,fever,headache,chills
+Measles,cough,runny nose,high fever,red eyes,rash
+Parkinson's Disease,slowed movement,tremor,stiffness,balance problems,chest pain
+Heart Attack,cold sweat,chest pain,nausea,shortness of breath,fatigue
+Anemia,weakness,shortness of breath,fatigue,pale skin,dizziness
+Food Poisoning,fever,diarrhea,abdominal pain,vomiting,nausea
+Rabies,fever,headache,anxiety,difficulty swallowing,confusion
+Hyperthyroidism,anxiety,sweating,increased appetite,rapid heartbeat,weight loss
+Appendicitis,abdominal pain,fever,nausea,vomiting,loss of appetite
+Mumps,fatigue,fever,muscle aches,swollen salivary glands,headache
+Gastroenteritis,diarrhea,fever,abdominal pain,vomiting,headache
+Sinusitis,nasal congestion,cough,headache,facial pain,fatigue
+Stroke,trouble speaking,severe headache,confusion,dizziness,sudden numbness
+Chickenpox,fever,loss of appetite,rash,fatigue,itching
+Gastroenteritis,abdominal pain,fever,vomiting,headache,diarrhea
+Tetanus,sweating,jaw cramping,muscle spasms,headache,fever
+Migraine,vomiting,sensitivity to light,nausea,severe headache,sensitivity to sound
+Appendicitis,vomiting,nausea,fever,loss of appetite,abdominal pain
+Hypertension,dizziness,shortness of breath,headache,chest pain,blurred vision
+Dengue Fever,rash,pain behind eyes,severe headache,high fever,joint pain
+Arthritis,decreased range of motion,joint pain,stiffness,swelling,sensitivity to light
+Diabetes,fatigue,increased hunger,weight loss,frequent urination,increased thirst
+Tetanus,jaw cramping,fever,headache,muscle spasms,sweating
+Typhoid,headache,constipation,abdominal pain,fever,rash
+Stroke,severe headache,dizziness,sudden numbness,trouble speaking,confusion
+Heart Attack,chest pain,fatigue,shortness of breath,nausea,cold sweat
+Chickenpox,fatigue,rash,itching,fever,loss of appetite
+Diphtheria,fever,fatigue,sore throat,difficulty breathing,swollen glands
+Pneumonia,fatigue,difficulty breathing,cough,fever,chest pain
+Pertussis,vomiting,runny nose,mild fever,severe cough,fatigue
+Common Cold,sneezing,headache,cough,sore throat,runny nose
+Influenza,cough,headache,muscle pain,fatigue,fever
+Polio,sore throat,vomiting,headache,fever,fatigue
+Dengue Fever,pain behind eyes,rash,joint pain,high fever,severe headache
+Sinusitis,fatigue,cough,headache,facial pain,nasal congestion
+Multiple Sclerosis,weakness,vision problems,tingling,fatigue,numbness
+Hyperthyroidism,rapid heartbeat,anxiety,sweating,weight loss,increased appetite
+Migraine,vomiting,sensitivity to sound,severe headache,nausea,sensitivity to light
+Malaria,headache,muscle pain,chills,nausea,fever
+Mumps,muscle aches,fever,swollen salivary glands,headache,fatigue
+Asthma,chest tightness,cough,shortness of breath,wheezing,jaw cramping
+Heart Attack,shortness of breath,chest pain,nausea,cold sweat,fatigue
+Appendicitis,fever,nausea,abdominal pain,loss of appetite,vomiting
+Hepatitis,fatigue,jaundice,nausea,dark urine,abdominal pain
+Migraine,sensitivity to light,vomiting,severe headache,nausea,sensitivity to sound
+Urinary Tract Infection,burning sensation,cloudy urine,frequent urination,abdominal pain,cough
+Sinusitis,nasal congestion,facial pain,cough,fatigue,headache
+Hypertension,blurred vision,headache,shortness of breath,dizziness,chest pain
+Influenza,cough,muscle pain,fever,fatigue,headache
+Malaria,nausea,chills,fever,headache,muscle pain
+Parkinson's Disease,slowed movement,stiffness,balance problems,tremor,sudden numbness
+Bronchitis,fever,cough,mucus production,shortness of breath,fatigue
+Migraine,severe headache,sensitivity to sound,vomiting,sensitivity to light,nausea
+Dengue Fever,rash,high fever,severe headache,pain behind eyes,joint pain
+Pertussis,runny nose,severe cough,fatigue,mild fever,vomiting
+Chickenpox,rash,loss of appetite,fatigue,fever,itching
+Stroke,confusion,sudden numbness,severe headache,dizziness,trouble speaking
+Gastroenteritis,vomiting,diarrhea,abdominal pain,headache,fever
+Heart Attack,cold sweat,nausea,chest pain,fatigue,shortness of breath
+Arthritis,decreased range of motion,stiffness,joint pain,swelling,tingling
+Alzheimer's Disease,mood changes,confusion,memory loss,difficulty speaking,joint pain
+Typhoid,rash,constipation,headache,abdominal pain,fever
+Dengue Fever,joint pain,pain behind eyes,high fever,rash,severe headache
+Tetanus,sweating,headache,jaw cramping,muscle spasms,fever
+Kidney Stones,nausea,severe pain,vomiting,cloudy urine,pain during urination
+Migraine,vomiting,sensitivity to light,severe headache,sensitivity to sound,nausea
+Heart Attack,chest pain,fatigue,nausea,shortness of breath,cold sweat
+Hepatitis,abdominal pain,nausea,jaundice,dark urine,fatigue
+Food Poisoning,fever,diarrhea,vomiting,nausea,abdominal pain
+Pneumonia,difficulty breathing,fever,fatigue,cough,chest pain
+Chickenpox,loss of appetite,fever,itching,fatigue,rash
+Typhoid,rash,headache,abdominal pain,fever,constipation
+Mumps,fatigue,swollen salivary glands,headache,muscle aches,fever
+Tuberculosis,fatigue,night sweats,weight loss,fever,cough
+Pertussis,mild fever,fatigue,vomiting,runny nose,severe cough
+Anemia,fatigue,dizziness,shortness of breath,weakness,pale skin
+Sinusitis,fatigue,facial pain,nasal congestion,cough,headache
+Chickenpox,fever,loss of appetite,rash,itching,fatigue
+Bronchitis,fatigue,mucus production,cough,shortness of breath,fever
+Parkinson's Disease,stiffness,tremor,slowed movement,balance problems,shortness of breath
+Hyperthyroidism,anxiety,rapid heartbeat,sweating,increased appetite,weight loss
+Diphtheria,fatigue,difficulty breathing,sore throat,fever,swollen glands
+Rabies,headache,fever,anxiety,confusion,difficulty swallowing
+Multiple Sclerosis,numbness,vision problems,fatigue,weakness,tingling
+Heart Attack,cold sweat,shortness of breath,fatigue,chest pain,nausea
+Chickenpox,itching,fatigue,fever,rash,loss of appetite
+Tuberculosis,weight loss,fever,fatigue,night sweats,cough
+Asthma,shortness of breath,cough,wheezing,chest tightness,high fever
+Sinusitis,nasal congestion,headache,cough,fatigue,facial pain
+Malaria,headache,nausea,muscle pain,chills,fever
+Chickenpox,fever,rash,itching,loss of appetite,fatigue
+Tuberculosis,fever,night sweats,weight loss,fatigue,cough
+Epilepsy,staring spell,temporary confusion,uncontrollable jerking,seizures,mucus production
+Hyperthyroidism,sweating,weight loss,increased appetite,rapid heartbeat,anxiety
+Rubella,red eyes,rash,fever,headache,runny nose
+Polio,fever,headache,sore throat,fatigue,vomiting
+Alzheimer's Disease,memory loss,confusion,difficulty speaking,mood changes,increased hunger

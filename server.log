@@ -1,0 +1,248 @@
+2025-05-18 14:47:39,875 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-18 14:47:41,428 - INFO - Model loaded successfully
+2025-05-18 14:47:41,428 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-18 14:47:41,429 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-18 14:47:41,429 - INFO - Disease information loaded successfully
+2025-05-18 14:47:41,430 - INFO - Disease predictor initialized successfully
+2025-05-18 14:47:41,430 - INFO - Disease predictor initialized successfully
+2025-05-18 14:47:41,431 - INFO - Starting Flask server
+2025-05-18 14:47:41,452 - WARNING -  * Debugger is active!
+2025-05-18 14:47:41,457 - INFO -  * Debugger PIN: 699-259-742
+2025-05-18 14:47:54,446 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-18 14:47:55,459 - INFO - Model loaded successfully
+2025-05-18 14:47:55,459 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-18 14:47:55,460 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-18 14:47:55,460 - INFO - Disease information loaded successfully
+2025-05-18 14:47:55,460 - INFO - Disease predictor initialized successfully
+2025-05-18 14:47:55,460 - INFO - Disease predictor initialized successfully
+2025-05-18 14:47:55,462 - INFO - Starting Flask server
+2025-05-18 14:47:55,491 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-18 14:47:55,491 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-18 14:47:55,502 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-18 14:47:56,777 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-18 14:47:58,160 - INFO - Model loaded successfully
+2025-05-18 14:47:58,160 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-18 14:47:58,162 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-18 14:47:58,162 - INFO - Disease information loaded successfully
+2025-05-18 14:47:58,163 - INFO - Disease predictor initialized successfully
+2025-05-18 14:47:58,163 - INFO - Disease predictor initialized successfully
+2025-05-18 14:47:58,166 - INFO - Starting Flask server
+2025-05-18 14:47:58,189 - WARNING -  * Debugger is active!
+2025-05-18 14:47:58,196 - INFO -  * Debugger PIN: 699-259-742
+2025-05-18 17:50:17,816 - INFO -  * Detected change in 'D:\\AI-Healthcare bot\\app.py', reloading
+2025-05-18 17:50:17,817 - INFO -  * Detected change in 'D:\\AI-Healthcare bot\\app.py', reloading
+2025-05-18 17:50:18,960 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-18 17:50:21,074 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-18 17:50:21,095 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-18 17:50:22,815 - INFO - Model loaded successfully
+2025-05-18 17:50:22,817 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-18 17:50:22,819 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-18 17:50:22,819 - INFO - Model loaded successfully
+2025-05-18 17:50:22,819 - INFO - Disease information loaded successfully
+2025-05-18 17:50:22,819 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-18 17:50:22,820 - INFO - Disease predictor initialized successfully
+2025-05-18 17:50:22,820 - INFO - Disease predictor initialized successfully
+2025-05-18 17:50:22,821 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-18 17:50:22,822 - INFO - Disease information loaded successfully
+2025-05-18 17:50:22,822 - INFO - Disease predictor initialized successfully
+2025-05-18 17:50:22,823 - INFO - Disease predictor initialized successfully
+2025-05-18 17:50:22,824 - INFO - Starting Flask server
+2025-05-18 17:50:22,826 - INFO - Starting Flask server
+2025-05-18 17:50:22,850 - WARNING -  * Debugger is active!
+2025-05-18 17:50:22,859 - INFO -  * Debugger PIN: 699-259-742
+2025-05-18 17:50:22,860 - WARNING -  * Debugger is active!
+2025-05-18 17:50:22,871 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 10:34:50,089 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 10:34:52,366 - INFO - Model loaded successfully
+2025-05-22 10:34:52,366 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 10:34:52,369 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 10:34:52,369 - INFO - Disease information loaded successfully
+2025-05-22 10:34:52,370 - INFO - Disease predictor initialized successfully
+2025-05-22 10:34:52,370 - INFO - Disease predictor initialized successfully
+2025-05-22 10:34:52,372 - INFO - Starting Flask server
+2025-05-22 10:34:52,473 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.21.82.70:5000
+2025-05-22 10:34:52,474 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-22 10:34:52,501 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 10:34:53,821 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 10:34:54,978 - INFO - Model loaded successfully
+2025-05-22 10:34:54,978 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 10:34:54,979 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 10:34:54,980 - INFO - Disease information loaded successfully
+2025-05-22 10:34:54,980 - INFO - Disease predictor initialized successfully
+2025-05-22 10:34:54,980 - INFO - Disease predictor initialized successfully
+2025-05-22 10:34:54,984 - INFO - Starting Flask server
+2025-05-22 10:34:55,016 - WARNING -  * Debugger is active!
+2025-05-22 10:34:55,031 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 10:38:43,065 - INFO - Fetching symptoms list
+2025-05-22 10:38:43,067 - INFO - Found 89 symptoms
+2025-05-22 10:38:43,075 - INFO - 127.0.0.1 - - [22/May/2025 10:38:43] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 10:38:43,328 - INFO - Fetching symptoms list
+2025-05-22 10:38:43,329 - INFO - Found 89 symptoms
+2025-05-22 10:38:43,331 - INFO - 127.0.0.1 - - [22/May/2025 10:38:43] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 10:39:15,972 - INFO - Fetching symptoms list
+2025-05-22 10:39:15,972 - INFO - Found 89 symptoms
+2025-05-22 10:39:15,973 - INFO - 127.0.0.1 - - [22/May/2025 10:39:15] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 10:39:16,235 - INFO - Fetching symptoms list
+2025-05-22 10:39:16,236 - INFO - Found 89 symptoms
+2025-05-22 10:39:16,237 - INFO - 127.0.0.1 - - [22/May/2025 10:39:16] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 10:39:26,069 - INFO - 127.0.0.1 - - [22/May/2025 10:39:26] "OPTIONS /api/predict HTTP/1.1" 200 -
+2025-05-22 10:39:26,337 - INFO - Received prediction request
+2025-05-22 10:39:26,340 - INFO - Predicting for symptoms: [None]
+2025-05-22 10:39:26,344 - WARNING - No valid symptoms provided
+2025-05-22 10:39:26,346 - INFO - Prediction result: {'error': 'No valid symptoms provided. Please check your input.', 'unknown_symptoms': []}
+2025-05-22 10:39:26,349 - INFO - 127.0.0.1 - - [22/May/2025 10:39:26] "POST /api/predict HTTP/1.1" 200 -
+2025-05-22 10:39:30,714 - INFO - Fetching symptoms list
+2025-05-22 10:39:30,715 - INFO - Found 89 symptoms
+2025-05-22 10:39:30,716 - INFO - 127.0.0.1 - - [22/May/2025 10:39:30] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 10:39:31,027 - INFO - Fetching symptoms list
+2025-05-22 10:39:31,029 - INFO - Found 89 symptoms
+2025-05-22 10:39:31,031 - INFO - 127.0.0.1 - - [22/May/2025 10:39:31] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 10:40:32,591 - INFO -  * Detected change in 'D:\\AI-Healthcare bot\\backend\\app.py', reloading
+2025-05-22 10:40:32,592 - INFO -  * Detected change in 'D:\\AI-Healthcare bot\\backend\\app.py', reloading
+2025-05-22 10:40:33,257 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 10:40:34,974 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 10:40:36,564 - INFO - Model loaded successfully
+2025-05-22 10:40:36,565 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 10:40:36,566 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 10:40:36,567 - INFO - Disease information loaded successfully
+2025-05-22 10:40:36,568 - INFO - Disease predictor initialized successfully
+2025-05-22 10:40:36,568 - INFO - Disease predictor initialized successfully
+2025-05-22 10:40:36,570 - INFO - Starting Flask server
+2025-05-22 10:40:36,600 - WARNING -  * Debugger is active!
+2025-05-22 10:40:36,605 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 10:41:03,880 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 10:41:05,482 - INFO - Model loaded successfully
+2025-05-22 10:41:05,483 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 10:41:05,485 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 10:41:05,485 - INFO - Disease information loaded successfully
+2025-05-22 10:41:05,486 - INFO - Disease predictor initialized successfully
+2025-05-22 10:41:05,486 - INFO - Disease predictor initialized successfully
+2025-05-22 10:41:05,489 - INFO - Starting Flask server
+2025-05-22 10:41:05,560 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.21.82.70:5000
+2025-05-22 10:41:05,560 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-22 10:41:05,578 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 10:41:06,699 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 10:41:08,902 - INFO - Model loaded successfully
+2025-05-22 10:41:08,904 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 10:41:08,909 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 10:41:08,911 - INFO - Disease information loaded successfully
+2025-05-22 10:41:08,914 - INFO - Disease predictor initialized successfully
+2025-05-22 10:41:08,916 - INFO - Disease predictor initialized successfully
+2025-05-22 10:41:08,928 - INFO - Starting Flask server
+2025-05-22 10:41:08,962 - WARNING -  * Debugger is active!
+2025-05-22 10:41:08,973 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 10:41:19,978 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 10:41:21,832 - INFO - Model loaded successfully
+2025-05-22 10:41:21,833 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 10:41:21,834 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 10:41:21,835 - INFO - Disease information loaded successfully
+2025-05-22 10:41:21,835 - INFO - Disease predictor initialized successfully
+2025-05-22 10:41:21,835 - INFO - Disease predictor initialized successfully
+2025-05-22 10:41:21,838 - INFO - Starting Flask server
+2025-05-22 10:41:21,904 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.21.82.70:5000
+2025-05-22 10:41:21,905 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-22 10:41:21,929 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 10:41:24,248 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 10:41:26,112 - INFO - Model loaded successfully
+2025-05-22 10:41:26,113 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 10:41:26,114 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 10:41:26,114 - INFO - Disease information loaded successfully
+2025-05-22 10:41:26,115 - INFO - Disease predictor initialized successfully
+2025-05-22 10:41:26,116 - INFO - Disease predictor initialized successfully
+2025-05-22 10:41:26,117 - INFO - Starting Flask server
+2025-05-22 10:41:26,141 - WARNING -  * Debugger is active!
+2025-05-22 10:41:26,151 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 10:44:31,298 - INFO - Fetching symptoms list
+2025-05-22 10:44:31,300 - INFO - Found 89 symptoms
+2025-05-22 10:44:31,306 - INFO - 127.0.0.1 - - [22/May/2025 10:44:31] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 10:51:11,932 - INFO - Fetching symptoms list
+2025-05-22 10:51:11,934 - INFO - Found 89 symptoms
+2025-05-22 10:51:11,935 - INFO - 127.0.0.1 - - [22/May/2025 10:51:11] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 10:51:38,107 - INFO - Fetching symptoms list
+2025-05-22 10:51:38,108 - INFO - Found 89 symptoms
+2025-05-22 10:51:38,111 - INFO - 127.0.0.1 - - [22/May/2025 10:51:38] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 10:51:38,367 - INFO - Fetching symptoms list
+2025-05-22 10:51:38,369 - INFO - Found 89 symptoms
+2025-05-22 10:51:38,371 - INFO - 127.0.0.1 - - [22/May/2025 10:51:38] "GET /api/symptoms HTTP/1.1" 200 -
+2025-05-22 11:59:36,106 - INFO -  * Detected change in 'D:\\AI-Healthcare bot\\model\\train.py', reloading
+2025-05-22 11:59:36,106 - INFO -  * Detected change in 'D:\\AI-Healthcare bot\\model\\train.py', reloading
+2025-05-22 11:59:38,996 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 11:59:39,045 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 11:59:44,075 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 11:59:44,088 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 11:59:47,649 - INFO - Model loaded successfully
+2025-05-22 11:59:47,650 - INFO - Model loaded successfully
+2025-05-22 11:59:47,653 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 11:59:47,655 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 11:59:47,655 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 11:59:47,660 - INFO - Disease information loaded successfully
+2025-05-22 11:59:47,660 - INFO - Disease predictor initialized successfully
+2025-05-22 11:59:47,660 - INFO - Disease predictor initialized successfully
+2025-05-22 11:59:47,663 - INFO - Starting Flask server
+2025-05-22 11:59:47,707 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 11:59:47,721 - INFO - Disease information loaded successfully
+2025-05-22 11:59:47,732 - WARNING -  * Debugger is active!
+2025-05-22 11:59:47,739 - INFO - Disease predictor initialized successfully
+2025-05-22 11:59:47,744 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 11:59:47,748 - INFO - Disease predictor initialized successfully
+2025-05-22 11:59:47,764 - INFO - Starting Flask server
+2025-05-22 11:59:47,829 - WARNING -  * Debugger is active!
+2025-05-22 11:59:47,842 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 12:00:06,970 - INFO -  * Detected change in 'D:\\AI-Healthcare bot\\model\\predict.py', reloading
+2025-05-22 12:00:06,972 - INFO -  * Detected change in 'D:\\AI-Healthcare bot\\model\\predict.py', reloading
+2025-05-22 12:00:07,856 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 12:00:07,970 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 12:00:09,972 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 12:00:09,974 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 12:00:12,578 - INFO - Model loaded successfully
+2025-05-22 12:00:12,599 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 12:00:12,604 - INFO - Model loaded successfully
+2025-05-22 12:00:12,615 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 12:00:12,616 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 12:00:12,618 - INFO - Disease information loaded successfully
+2025-05-22 12:00:12,619 - INFO - Disease predictor initialized successfully
+2025-05-22 12:00:12,621 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 12:00:12,622 - INFO - Disease predictor initialized successfully
+2025-05-22 12:00:12,625 - INFO - Disease information loaded successfully
+2025-05-22 12:00:12,627 - INFO - Starting Flask server
+2025-05-22 12:00:12,628 - INFO - Disease predictor initialized successfully
+2025-05-22 12:00:12,697 - WARNING -  * Debugger is active!
+2025-05-22 12:00:12,736 - INFO - Disease predictor initialized successfully
+2025-05-22 12:00:12,761 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 12:00:12,763 - INFO - Starting Flask server
+2025-05-22 12:00:12,799 - WARNING -  * Debugger is active!
+2025-05-22 12:00:12,809 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 12:04:16,305 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\os.py', reloading
+2025-05-22 12:04:16,307 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\os.py', reloading
+2025-05-22 12:04:17,470 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 12:04:17,519 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-22 12:04:19,606 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 12:04:19,614 - INFO - Loading model from D:\AI-Healthcare bot\model\disease_prediction_model.pkl
+2025-05-22 12:04:21,930 - INFO - Model loaded successfully
+2025-05-22 12:04:21,931 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 12:04:21,933 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 12:04:21,933 - INFO - Disease information loaded successfully
+2025-05-22 12:04:21,934 - INFO - Disease predictor initialized successfully
+2025-05-22 12:04:21,935 - INFO - Disease predictor initialized successfully
+2025-05-22 12:04:21,939 - INFO - Starting Flask server
+2025-05-22 12:04:21,981 - WARNING -  * Debugger is active!
+2025-05-22 12:04:21,988 - INFO - Model loaded successfully
+2025-05-22 12:04:21,988 - INFO - Loading MultiLabelBinarizer from D:\AI-Healthcare bot\model\symptom_mlb.pkl
+2025-05-22 12:04:21,989 - INFO -  * Debugger PIN: 699-259-742
+2025-05-22 12:04:21,990 - INFO - MultiLabelBinarizer loaded successfully
+2025-05-22 12:04:21,991 - INFO - Disease information loaded successfully
+2025-05-22 12:04:21,992 - INFO - Disease predictor initialized successfully
+2025-05-22 12:04:21,997 - INFO - Disease predictor initialized successfully
+2025-05-22 12:04:22,002 - INFO - Starting Flask server
+2025-05-22 12:04:22,036 - WARNING -  * Debugger is active!
+2025-05-22 12:04:22,050 - INFO -  * Debugger PIN: 699-259-742

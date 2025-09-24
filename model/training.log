@@ -1,0 +1,322 @@
+2025-05-22 10:24:14,196 - INFO - Loading data from D:\AI-Healthcare bot\model\data\augmented_disease_symptoms.csv
+2025-05-22 10:24:14,228 - INFO - Loaded 479 records
+2025-05-22 10:24:14,229 - INFO - Number of unique diseases: 40
+2025-05-22 10:24:14,232 - INFO - 
+Disease distribution:
+2025-05-22 10:24:14,234 - INFO - disease
+pertussis                  18
+chickenpox                 17
+gastroenteritis            16
+malaria                    16
+heart attack               16
+appendicitis               15
+asthma                     15
+tetanus                    15
+migraine                   14
+food poisoning             14
+parkinson's disease        14
+hepatitis                  13
+typhoid                    13
+sinusitis                  13
+diphtheria                 13
+dengue fever               13
+hyperthyroidism            12
+diabetes                   12
+tuberculosis               12
+polio                      12
+rabies                     12
+hypertension               11
+alzheimer's disease        11
+epilepsy                   11
+anemia                     11
+cholera                    11
+measles                    11
+common cold                10
+bronchitis                 10
+pneumonia                  10
+osteoporosis               10
+mumps                      10
+urinary tract infection    10
+arthritis                  10
+stroke                      9
+rubella                     9
+hypothyroidism              8
+kidney stones               8
+multiple sclerosis          7
+influenza                   7
+2025-05-22 10:24:14,235 - INFO - Preprocessing data
+2025-05-22 10:24:14,273 - INFO - Found 89 unique symptoms
+2025-05-22 10:24:14,274 - INFO - First 5 symptoms: ['muscle spasms', 'facial pain', 'mild fever', 'increased thirst', 'weakness']
+2025-05-22 10:24:14,280 - INFO - Training model with cross-validation
+2025-05-22 10:24:14,724 - INFO - 
+Fold 1 results:
+2025-05-22 10:24:14,724 - INFO - Accuracy: 1.0000
+2025-05-22 10:24:14,725 - INFO - Weighted F1 Score: 1.0000
+2025-05-22 10:24:14,725 - INFO - 
+Classification Report:
+2025-05-22 10:24:14,738 - INFO -                          precision    recall  f1-score   support
+
+    alzheimer's disease       1.00      1.00      1.00         2
+                 anemia       1.00      1.00      1.00         2
+           appendicitis       1.00      1.00      1.00         3
+              arthritis       1.00      1.00      1.00         2
+                 asthma       1.00      1.00      1.00         3
+             bronchitis       1.00      1.00      1.00         2
+             chickenpox       1.00      1.00      1.00         3
+                cholera       1.00      1.00      1.00         2
+            common cold       1.00      1.00      1.00         2
+           dengue fever       1.00      1.00      1.00         3
+               diabetes       1.00      1.00      1.00         2
+             diphtheria       1.00      1.00      1.00         3
+               epilepsy       1.00      1.00      1.00         2
+         food poisoning       1.00      1.00      1.00         3
+        gastroenteritis       1.00      1.00      1.00         3
+           heart attack       1.00      1.00      1.00         3
+              hepatitis       1.00      1.00      1.00         3
+           hypertension       1.00      1.00      1.00         2
+        hyperthyroidism       1.00      1.00      1.00         2
+         hypothyroidism       1.00      1.00      1.00         2
+              influenza       1.00      1.00      1.00         2
+          kidney stones       1.00      1.00      1.00         1
+                malaria       1.00      1.00      1.00         3
+                measles       1.00      1.00      1.00         3
+               migraine       1.00      1.00      1.00         3
+     multiple sclerosis       1.00      1.00      1.00         1
+                  mumps       1.00      1.00      1.00         2
+           osteoporosis       1.00      1.00      1.00         2
+    parkinson's disease       1.00      1.00      1.00         3
+              pertussis       1.00      1.00      1.00         4
+              pneumonia       1.00      1.00      1.00         2
+                  polio       1.00      1.00      1.00         2
+                 rabies       1.00      1.00      1.00         2
+                rubella       1.00      1.00      1.00         2
+              sinusitis       1.00      1.00      1.00         3
+                 stroke       1.00      1.00      1.00         2
+                tetanus       1.00      1.00      1.00         3
+           tuberculosis       1.00      1.00      1.00         2
+                typhoid       1.00      1.00      1.00         3
+urinary tract infection       1.00      1.00      1.00         2
+
+               accuracy                           1.00        96
+              macro avg       1.00      1.00      1.00        96
+           weighted avg       1.00      1.00      1.00        96
+
+2025-05-22 10:24:15,190 - INFO - 
+Fold 2 results:
+2025-05-22 10:24:15,191 - INFO - Accuracy: 1.0000
+2025-05-22 10:24:15,191 - INFO - Weighted F1 Score: 1.0000
+2025-05-22 10:24:15,191 - INFO - 
+Classification Report:
+2025-05-22 10:24:15,198 - INFO -                          precision    recall  f1-score   support
+
+    alzheimer's disease       1.00      1.00      1.00         2
+                 anemia       1.00      1.00      1.00         2
+           appendicitis       1.00      1.00      1.00         3
+              arthritis       1.00      1.00      1.00         2
+                 asthma       1.00      1.00      1.00         3
+             bronchitis       1.00      1.00      1.00         2
+             chickenpox       1.00      1.00      1.00         4
+                cholera       1.00      1.00      1.00         2
+            common cold       1.00      1.00      1.00         2
+           dengue fever       1.00      1.00      1.00         2
+               diabetes       1.00      1.00      1.00         3
+             diphtheria       1.00      1.00      1.00         2
+               epilepsy       1.00      1.00      1.00         2
+         food poisoning       1.00      1.00      1.00         3
+        gastroenteritis       1.00      1.00      1.00         3
+           heart attack       1.00      1.00      1.00         3
+              hepatitis       1.00      1.00      1.00         3
+           hypertension       1.00      1.00      1.00         2
+        hyperthyroidism       1.00      1.00      1.00         2
+         hypothyroidism       1.00      1.00      1.00         2
+              influenza       1.00      1.00      1.00         1
+          kidney stones       1.00      1.00      1.00         2
+                malaria       1.00      1.00      1.00         4
+                measles       1.00      1.00      1.00         2
+               migraine       1.00      1.00      1.00         3
+     multiple sclerosis       1.00      1.00      1.00         2
+                  mumps       1.00      1.00      1.00         2
+           osteoporosis       1.00      1.00      1.00         2
+    parkinson's disease       1.00      1.00      1.00         2
+              pertussis       1.00      1.00      1.00         4
+              pneumonia       1.00      1.00      1.00         2
+                  polio       1.00      1.00      1.00         2
+                 rabies       1.00      1.00      1.00         2
+                rubella       1.00      1.00      1.00         2
+              sinusitis       1.00      1.00      1.00         2
+                 stroke       1.00      1.00      1.00         2
+                tetanus       1.00      1.00      1.00         3
+           tuberculosis       1.00      1.00      1.00         3
+                typhoid       1.00      1.00      1.00         3
+urinary tract infection       1.00      1.00      1.00         2
+
+               accuracy                           1.00        96
+              macro avg       1.00      1.00      1.00        96
+           weighted avg       1.00      1.00      1.00        96
+
+2025-05-22 10:24:15,587 - INFO - 
+Fold 3 results:
+2025-05-22 10:24:15,587 - INFO - Accuracy: 1.0000
+2025-05-22 10:24:15,588 - INFO - Weighted F1 Score: 1.0000
+2025-05-22 10:24:15,588 - INFO - 
+Classification Report:
+2025-05-22 10:24:15,593 - INFO -                          precision    recall  f1-score   support
+
+    alzheimer's disease       1.00      1.00      1.00         3
+                 anemia       1.00      1.00      1.00         2
+           appendicitis       1.00      1.00      1.00         3
+              arthritis       1.00      1.00      1.00         2
+                 asthma       1.00      1.00      1.00         3
+             bronchitis       1.00      1.00      1.00         2
+             chickenpox       1.00      1.00      1.00         4
+                cholera       1.00      1.00      1.00         3
+            common cold       1.00      1.00      1.00         2
+           dengue fever       1.00      1.00      1.00         2
+               diabetes       1.00      1.00      1.00         3
+             diphtheria       1.00      1.00      1.00         2
+               epilepsy       1.00      1.00      1.00         2
+         food poisoning       1.00      1.00      1.00         2
+        gastroenteritis       1.00      1.00      1.00         3
+           heart attack       1.00      1.00      1.00         3
+              hepatitis       1.00      1.00      1.00         2
+           hypertension       1.00      1.00      1.00         2
+        hyperthyroidism       1.00      1.00      1.00         2
+         hypothyroidism       1.00      1.00      1.00         2
+              influenza       1.00      1.00      1.00         1
+          kidney stones       1.00      1.00      1.00         2
+                malaria       1.00      1.00      1.00         3
+                measles       1.00      1.00      1.00         2
+               migraine       1.00      1.00      1.00         2
+     multiple sclerosis       1.00      1.00      1.00         2
+                  mumps       1.00      1.00      1.00         2
+           osteoporosis       1.00      1.00      1.00         2
+    parkinson's disease       1.00      1.00      1.00         3
+              pertussis       1.00      1.00      1.00         3
+              pneumonia       1.00      1.00      1.00         2
+                  polio       1.00      1.00      1.00         3
+                 rabies       1.00      1.00      1.00         3
+                rubella       1.00      1.00      1.00         2
+              sinusitis       1.00      1.00      1.00         2
+                 stroke       1.00      1.00      1.00         2
+                tetanus       1.00      1.00      1.00         3
+           tuberculosis       1.00      1.00      1.00         3
+                typhoid       1.00      1.00      1.00         3
+urinary tract infection       1.00      1.00      1.00         2
+
+               accuracy                           1.00        96
+              macro avg       1.00      1.00      1.00        96
+           weighted avg       1.00      1.00      1.00        96
+
+2025-05-22 10:24:16,061 - INFO - 
+Fold 4 results:
+2025-05-22 10:24:16,061 - INFO - Accuracy: 1.0000
+2025-05-22 10:24:16,062 - INFO - Weighted F1 Score: 1.0000
+2025-05-22 10:24:16,062 - INFO - 
+Classification Report:
+2025-05-22 10:24:16,070 - INFO -                          precision    recall  f1-score   support
+
+    alzheimer's disease       1.00      1.00      1.00         2
+                 anemia       1.00      1.00      1.00         3
+           appendicitis       1.00      1.00      1.00         3
+              arthritis       1.00      1.00      1.00         2
+                 asthma       1.00      1.00      1.00         3
+             bronchitis       1.00      1.00      1.00         2
+             chickenpox       1.00      1.00      1.00         3
+                cholera       1.00      1.00      1.00         2
+            common cold       1.00      1.00      1.00         2
+           dengue fever       1.00      1.00      1.00         3
+               diabetes       1.00      1.00      1.00         2
+             diphtheria       1.00      1.00      1.00         3
+               epilepsy       1.00      1.00      1.00         2
+         food poisoning       1.00      1.00      1.00         3
+        gastroenteritis       1.00      1.00      1.00         3
+           heart attack       1.00      1.00      1.00         4
+              hepatitis       1.00      1.00      1.00         2
+           hypertension       1.00      1.00      1.00         3
+        hyperthyroidism       1.00      1.00      1.00         3
+         hypothyroidism       1.00      1.00      1.00         1
+              influenza       1.00      1.00      1.00         1
+          kidney stones       1.00      1.00      1.00         2
+                malaria       1.00      1.00      1.00         3
+                measles       1.00      1.00      1.00         2
+               migraine       1.00      1.00      1.00         3
+     multiple sclerosis       1.00      1.00      1.00         1
+                  mumps       1.00      1.00      1.00         2
+           osteoporosis       1.00      1.00      1.00         2
+    parkinson's disease       1.00      1.00      1.00         3
+              pertussis       1.00      1.00      1.00         3
+              pneumonia       1.00      1.00      1.00         2
+                  polio       1.00      1.00      1.00         3
+                 rabies       1.00      1.00      1.00         3
+                rubella       1.00      1.00      1.00         1
+              sinusitis       1.00      1.00      1.00         3
+                 stroke       1.00      1.00      1.00         2
+                tetanus       1.00      1.00      1.00         3
+           tuberculosis       1.00      1.00      1.00         2
+                typhoid       1.00      1.00      1.00         2
+urinary tract infection       1.00      1.00      1.00         2
+
+               accuracy                           1.00        96
+              macro avg       1.00      1.00      1.00        96
+           weighted avg       1.00      1.00      1.00        96
+
+2025-05-22 10:24:16,786 - INFO - 
+Fold 5 results:
+2025-05-22 10:24:16,794 - INFO - Accuracy: 1.0000
+2025-05-22 10:24:16,797 - INFO - Weighted F1 Score: 1.0000
+2025-05-22 10:24:16,797 - INFO - 
+Classification Report:
+2025-05-22 10:24:16,810 - INFO -                          precision    recall  f1-score   support
+
+    alzheimer's disease       1.00      1.00      1.00         2
+                 anemia       1.00      1.00      1.00         2
+           appendicitis       1.00      1.00      1.00         3
+              arthritis       1.00      1.00      1.00         2
+                 asthma       1.00      1.00      1.00         3
+             bronchitis       1.00      1.00      1.00         2
+             chickenpox       1.00      1.00      1.00         3
+                cholera       1.00      1.00      1.00         2
+            common cold       1.00      1.00      1.00         2
+           dengue fever       1.00      1.00      1.00         3
+               diabetes       1.00      1.00      1.00         2
+             diphtheria       1.00      1.00      1.00         3
+               epilepsy       1.00      1.00      1.00         3
+         food poisoning       1.00      1.00      1.00         3
+        gastroenteritis       1.00      1.00      1.00         4
+           heart attack       1.00      1.00      1.00         3
+              hepatitis       1.00      1.00      1.00         3
+           hypertension       1.00      1.00      1.00         2
+        hyperthyroidism       1.00      1.00      1.00         3
+         hypothyroidism       1.00      1.00      1.00         1
+              influenza       1.00      1.00      1.00         2
+          kidney stones       1.00      1.00      1.00         1
+                malaria       1.00      1.00      1.00         3
+                measles       1.00      1.00      1.00         2
+               migraine       1.00      1.00      1.00         3
+     multiple sclerosis       1.00      1.00      1.00         1
+                  mumps       1.00      1.00      1.00         2
+           osteoporosis       1.00      1.00      1.00         2
+    parkinson's disease       1.00      1.00      1.00         3
+              pertussis       1.00      1.00      1.00         4
+              pneumonia       1.00      1.00      1.00         2
+                  polio       1.00      1.00      1.00         2
+                 rabies       1.00      1.00      1.00         2
+                rubella       1.00      1.00      1.00         2
+              sinusitis       1.00      1.00      1.00         3
+                 stroke       1.00      1.00      1.00         1
+                tetanus       1.00      1.00      1.00         3
+           tuberculosis       1.00      1.00      1.00         2
+                typhoid       1.00      1.00      1.00         2
+urinary tract infection       1.00      1.00      1.00         2
+
+               accuracy                           1.00        95
+              macro avg       1.00      1.00      1.00        95
+           weighted avg       1.00      1.00      1.00        95
+
+2025-05-22 10:24:16,812 - INFO - 
+Average cross-validation results:
+2025-05-22 10:24:16,818 - INFO - Average Accuracy: 1.0000
+2025-05-22 10:24:16,824 - INFO - Average Weighted F1 Score: 1.0000
+2025-05-22 10:24:17,484 - INFO - Saving model to model\disease_prediction_model.pkl
+2025-05-22 10:24:17,660 - INFO - Saving MultiLabelBinarizer to model\symptom_mlb.pkl
+2025-05-22 10:24:17,676 - INFO - Training completed successfully!

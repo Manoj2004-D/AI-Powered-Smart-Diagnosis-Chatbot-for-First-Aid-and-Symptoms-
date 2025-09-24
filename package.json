@@ -1,0 +1,12 @@
+{
+  "name": "ai-healthcare-bot",
+  "version": "1.0.0",
+  "description": "A modern, full-stack AI-powered web application designed to predict human diseases based on user-inputted symptoms. The system uses a trained machine learning model to analyze symptoms and provide possible diagnoses with confidence levels, along with precautions, prevention tips, and guidance on when to seek medical attention.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
